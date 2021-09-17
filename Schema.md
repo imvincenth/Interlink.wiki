@@ -123,9 +123,24 @@
 <br/>
 
 ### **`Profiles`**
-
+|      Column     | Data Type |          Details          |
+|:---------------:|:---------:|:-------------------------:|
+| `id`            |  integer  | not null, **primary key** |
+| `education_id`  |  integer  | indexed, foreign key      |
+| `experience_id` |  integer  | indexed, foreign key      |
+| `first_name`    |   string  | not null                  |
+| `last_name`     |   string  | not null                  |
+| `pronouns`      |   string  | optional                  |
+| `headline`      |    text   | not null                  |
+| `description`   |    text   | optional                  |
+| `created_at`    |  datetime | not null                  |
+| `updated_at`    |  datetime | not null                  |
 
 (Joins)
 
+- `education_id` references `education`
+- `experience_id` references `experience`
+- index on `education_id`
+- index on `experience_id`
 
 <br/>
