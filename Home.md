@@ -3,7 +3,7 @@ Welcome to the Interlink wiki!
 # Interlink Design Documents
 
 * [MVP List](https://github.com/imvincenth/Interlink/wiki/MVP-List)
-* Schema
+* [Schema](https://github.com/imvincenth/Interlink/wiki/Schema)
 * Sample State
 * Frontend routes and components
 * Backend routes
