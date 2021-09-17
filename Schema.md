@@ -1,0 +1,131 @@
+### **`Users`**
+|       Column      | Data Type |          Details          |
+|:-----------------:|:---------:|:-------------------------:|
+| `id`              |  integer  | not null, **primary key** |
+| `email`           |   string  | not null, indexed, unique |
+| `password_digest` |   string  | not null                  |
+| `session_token`   |   string  | not null, indexed, unique |
+| `created_at`      |  datetime | not null                  |
+| `updated_at`      |  datetime | not null                  |
+
+- index on `email, unique: true`
+- index on `session_token, unique: true`
+
+<br/>
+
+### **`Posts`**
+|    Column    | Data Type |             Details            |
+|:------------:|:---------:|:------------------------------:|
+| `id`         |  integer  | not null, **primary key**      |
+| `body`       |    text   | not null                       |
+| `user_id`    |  integer  | not null, indexed, foreign key |
+| `created_at` |  datetime | not null                       |
+| `updated_at` |  datetime | not null                       |
+
+- `user_id` references `users`
+- index on `user_id`
+
+<br/>
+
+### **`Comments`**
+|    Column    | Data Type |             Details            |
+|:------------:|:---------:|:------------------------------:|
+| `id`         |  integer  | not null, **primary key**      |
+| `body`       |    text   | not null                       |
+| `user_id`    |  integer  | not null, indexed, foreign key |
+| `parent_id`  |  integer  | not null, indexed, foreign key |
+| `created_at` |  datetime | not null                       |
+| `updated_at` |  datetime | not null                       |
+
+- `user_id` references `users`
+- `parent_id` references `posts` or `comments`
+- index on [`user_id`, `parent_id`], unique: true
+
+<br/>
+
+### **`Reactions`**
+|     Column     | Data Type |             Details            |
+|:--------------:|:---------:|:------------------------------:|
+| `id`           |  integer  | not null, **primary key**      |
+| `reactor_id`   |  integer  | not null, indexed, foreign key |
+| `reactable_id` |  integer  | not null, indexed, foreign key |
+| `react_type`   |   string  | not null                       |
+| `created_at`   |  datetime | not null                       |
+| `updated_at`   |  datetime | not null                       |
+
+(Joins)
+
+- `reactor_id` references `users`
+- `reactable_id` references `posts` or `comments`
+- index on `reactor_id`
+- index on `reactable_id`
+
+<br/>
+
+### **`Connections`**
+|     Column     | Data Type |             Details            |
+|:--------------:|:---------:|:------------------------------:|
+| `id`           |  integer  | not null, **primary key**      |
+| `connector_id` |  integer  | not null, indexed, foreign key |
+| `connectee_id` |  integer  | not null, indexed, foreign key |
+| `created_at`   |  datetime | not null                       |
+| `updated_at`   |  datetime | not null                       |
+
+- `connector_id` references `users`
+- `connectee_id` references `users`
+- index on `connector_id`
+- index on `connectee_id`
+
+<br/>
+
+### **`Education`**
+|       Column       | Data Type |             Details            |
+|:------------------:|:---------:|:------------------------------:|
+| `id`               |  integer  | not null, **primary key**      |
+| `profile_id`       |  integer  | not null, indexed, foreign key |
+| `school`           |   string  | not null                       |
+| `degree`           |   string  | optional                       |
+| `subject`          |   string  | optional                       |
+| `start_date`       |  integer  | optional                       |
+| `end_date`         |  integer  | optional                       |
+| `grade`            |   string  | optional                       |
+| `extracurriculars` |    text   | optional                       |
+| `description`      |    text   | optional                       |
+| `created_at`       |  datetime | not null                       |
+| `updated_at`       |  datetime | not null                       |
+
+- `profile_id` references `profiles`
+- index on `profile_id`
+
+<br/>
+
+### **`Experience`**
+|       Column      | Data Type |             Details            |
+|:-----------------:|:---------:|:------------------------------:|
+| `id`              |  integer  | not null, **primary key**      |
+| `profile_id`      |  integer  | not null, indexed, foreign key |
+| `title`           |   string  | not null                       |
+| `employment_type` |   string  | optional                       |
+| `company`         |   string  | not null                       |
+| `location`        |   string  | optional                       |
+| `start_date`      |  integer  | not null                       |
+| `current_role`    |  boolean  | not null                       |
+| `end_date`        |  integer  | not null                       |
+| `industry`        |   string  | not null                       |
+| `headline`        |    text   | not null                       |
+| `description`     |    text   | optional                       |
+| `created_at`      |  datetime | not null                       |
+| `updated_at`      |  datetime | not null                       |
+
+- `profile_id` references `profiles`
+- index on `profile_id`
+
+<br/>
+
+### **`Profiles`**
+
+
+(Joins)
+
+
+<br/>
