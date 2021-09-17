@@ -2,7 +2,7 @@
 
 Interlink is a clone of LinkedIn, a networking platform designed for professionals. Users create profiles to portray their past work experiences, education, and skills to potential employers. Users are able to make posts on business-related topics, comment on posts, and "like" posts and comments.
 
-### 1. Hosting on Heroku (09/20/21 0.5 Days)
+### 1. Hosting on Heroku (09/20/21, 0.5 Days)
 
 ### 2. User Authentication (2 Days)
 + Users can sign up, sign in, and log out
