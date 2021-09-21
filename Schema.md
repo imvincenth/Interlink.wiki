@@ -126,6 +126,7 @@
 |      Column     | Data Type |          Details          |
 |:---------------:|:---------:|:-------------------------:|
 | `id`            |  integer  | not null, **primary key** |
+| `user_id`       |  integer  | indexed, foreign key      |
 | `education_id`  |  integer  | indexed, foreign key      |
 | `experience_id` |  integer  | indexed, foreign key      |
 | `first_name`    |   string  | not null                  |
@@ -138,8 +139,10 @@
 
 (Joins)
 
+- `user_id` references `user`
 - `education_id` references `education`
 - `experience_id` references `experience`
+- index on `user_id`
 - index on `education_id`
 - index on `experience_id`
 
