@@ -21,6 +21,7 @@ Interlink is a clone of LinkedIn, a networking platform designed for professiona
 + The number of likes is displayed
 + A list of "likers" is displayed on click
 ### 6. News Feed (2 days)
++ Users will see a feed of posts from their connections
 ### BONUS Search Users
 + Users can search for and connect with other Interlink users.
 
