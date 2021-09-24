@@ -12,7 +12,7 @@
 - `profile_id` references `profiles`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
-- index on `profile_id`
+- index on `profile_id, `
 
 <br/>
 
