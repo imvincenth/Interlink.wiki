@@ -9,6 +9,7 @@
 | `created_at`      |  datetime | not null                  |
 | `updated_at`      |  datetime | not null                  |
 
+- `profile_id` references `profiles`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 
