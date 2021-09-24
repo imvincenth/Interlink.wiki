@@ -1,4 +1,5 @@
-```{
+```
+{
     entities: {
         users: {
             1: {
@@ -20,4 +21,4 @@
                 id: 4,
                 email: "hanjieun@email.com"
             }
-        },```
+        },
