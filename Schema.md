@@ -1,17 +1,18 @@
 ### **`Users`**
-|       Column      | Data Type |          Details          |
-|:-----------------:|:---------:|:-------------------------:|
-| `id`              |  integer  | not null, **primary key** |
-| `email`           |   string  | not null, indexed, unique |
-| `password_digest` |   string  | not null                  |
-| `session_token`   |   string  | not null, indexed, unique |
-| `profile_id`      |  integer  | not null                  |
-| `created_at`      |  datetime | not null                  |
-| `updated_at`      |  datetime | not null                  |
+|       Column      | Data Type |             Details            |
+|:-----------------:|:---------:|:------------------------------:|
+| `id`              |  integer  | not null, **primary key**      |
+| `email`           |   string  | not null, indexed, unique      |
+| `password_digest` |   string  | not null                       |
+| `session_token`   |   string  | not null, indexed, unique      |
+| `profile_id`      |  integer  | not null, indexed, foreign key |
+| `created_at`      |  datetime | not null                       |
+| `updated_at`      |  datetime | not null                       |
 
 - `profile_id` references `profiles`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
+- index on `profile_id`
 
 <br/>
 
