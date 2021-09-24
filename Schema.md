@@ -78,7 +78,7 @@
 | `id`           |  integer  | not null, **primary key**      |
 | `connector_id` |  integer  | not null, indexed, foreign key |
 | `connectee_id` |  integer  | not null, indexed, foreign key |
-| `status`       |  boolean  | not null                       |
+| `status`       |  string   | not null                       |
 | `created_at`   |  datetime | not null                       |
 | `updated_at`   |  datetime | not null                       |
 
