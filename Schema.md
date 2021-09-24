@@ -37,7 +37,7 @@
 | `user_id`    |  integer  | not null, indexed, foreign key |
 | `comment_id` |  integer  | optional, indexed, foreign key |
 | `post_id`    |  integer  | optional, indexed, foreign key |
-| `status`     |  boolean  | not null                       |
+| `body`       |  string   | not null                       |
 | `created_at` |  datetime | not null                       |
 | `updated_at` |  datetime | not null                       |
 
