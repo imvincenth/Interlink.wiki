@@ -12,7 +12,7 @@ Interlink is a clone of LinkedIn, a networking platform designed for professiona
 + Update with a profile picture, banner, and personal information
 + Users can add and update their work experience and education
 + Users can view the profiles of other users
-### 4. Posts & Comments & Likes (1 day)
+### 4. Posts/ Comments/ Likes (1 day)
 + Users can create posts with attachments
 + Logged in users can comment on and react to posts
 + Logged in users can delete and update their own comments
@@ -22,6 +22,6 @@ Interlink is a clone of LinkedIn, a networking platform designed for professiona
 ### 6. News Feed (2 days)
 + Users will see a feed of posts from their connections
 ### BONUS Search Users
-+ Users can search for and connect with other Interlink users.
++ Users can search for and connect with other Interlink users
 
 ### 7. Production README (0.5 days)
