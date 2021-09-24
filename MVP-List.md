@@ -16,10 +16,8 @@ Interlink is a clone of LinkedIn, a networking platform designed for professiona
 + Users can create posts with attachment
 + Logged in users can comment on posts
 + Logged in users can delete and update their own comments
-### 5. Likes (2 Days)
-+ Logged in users can "like" comments and posts
-+ The number of likes is displayed
-+ A list of "likers" is displayed on click
+### 5. Connection (2 Days)
++ 
 ### 6. News Feed (2 days)
 + Users will see a feed of posts from their connections
 ### BONUS Search Users
