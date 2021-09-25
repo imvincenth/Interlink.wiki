@@ -3,6 +3,8 @@
 |:-----------------:|:---------:|:------------------------------:|
 | `id`              |  integer  | not null, **primary key**      |
 | `email`           |   string  | not null, indexed, unique      |
+| `first_name`      |   string  | not null                       |
+| `last_name`       |   string  | not null                       |
 | `password_digest` |   string  | not null                       |
 | `session_token`   |   string  | not null, indexed, unique      |
 | `profile_id`      |  integer  | not null, indexed, foreign key |
@@ -12,7 +14,7 @@
 - `profile_id` references `profiles`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
-- index on `profile_id, `
+- index on `profile_id, unique: true`
 
 <br/>
 
@@ -93,7 +95,7 @@
 |       Column       | Data Type |             Details            |
 |:------------------:|:---------:|:------------------------------:|
 | `id`               |  integer  | not null, **primary key**      |
-| `profile_id`       |  integer  | not null, indexed, foreign key |
+| `user_id`          |  integer  | not null, indexed, foreign key |
 | `school`           |   string  | not null                       |
 | `degree`           |   string  | optional                       |
 | `subject`          |   string  | optional                       |
@@ -114,7 +116,7 @@
 |       Column      | Data Type |             Details            |
 |:-----------------:|:---------:|:------------------------------:|
 | `id`              |  integer  | not null, **primary key**      |
-| `profile_id`      |  integer  | not null, indexed, foreign key |
+| `user_id`         |  integer  | not null, indexed, foreign key |
 | `title`           |   string  | not null                       |
 | `employment_type` |   string  | optional                       |
 | `company`         |   string  | not null                       |
@@ -138,10 +140,6 @@
 |:---------------:|:---------:|:-------------------------:|
 | `id`            |  integer  | not null, **primary key** |
 | `user_id`       |  integer  | indexed, foreign key      |
-| `education_id`  |  integer  | indexed, foreign key      |
-| `experience_id` |  integer  | indexed, foreign key      |
-| `first_name`    |   string  | not null                  |
-| `last_name`     |   string  | not null                  |
 | `pronouns`      |   string  | optional                  |
 | `headline`      |    text   | not null                  |
 | `description`   |    text   | optional                  |
@@ -151,10 +149,6 @@
 (Joins)
 
 - `user_id` references `user`
-- `education_id` references `education`
-- `experience_id` references `experience`
 - index on `user_id`
-- index on `education_id`
-- index on `experience_id`
 
 <br/>
