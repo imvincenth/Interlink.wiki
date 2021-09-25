@@ -134,21 +134,3 @@
 - index on `profile_id`
 
 <br/>
-
-### **`Profiles`**
-|      Column     | Data Type |          Details          |
-|:---------------:|:---------:|:-------------------------:|
-| `id`            |  integer  | not null, **primary key** |
-| `user_id`       |  integer  | indexed, foreign key      |
-| `pronouns`      |   string  | optional                  |
-| `headline`      |    text   | not null                  |
-| `description`   |    text   | optional                  |
-| `created_at`    |  datetime | not null                  |
-| `updated_at`    |  datetime | not null                  |
-
-(Joins)
-
-- `user_id` references `user`
-- index on `user_id`
-
-<br/>
