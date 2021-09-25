@@ -122,7 +122,7 @@
 | `current_role`    |  boolean  | not null                       |
 | `end_date`        |  integer  | not null                       |
 | `industry`        |   string  | not null                       |
-| `headline`        |    text   | not null                       |
+| `headline`        |    text   | optional                       |
 | `description`     |    text   | optional                       |
 | `created_at`      |  datetime | not null                       |
 | `updated_at`      |  datetime | not null                       |
