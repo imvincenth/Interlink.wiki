@@ -107,8 +107,8 @@
 | `created_at`       |  datetime | not null                       |
 | `updated_at`       |  datetime | not null                       |
 
-- `profile_id` references `profiles`
-- index on `profile_id`
+- `user_id` references `users`
+- index on `user_id`
 
 <br/>
 
@@ -130,7 +130,7 @@
 | `created_at`      |  datetime | not null                       |
 | `updated_at`      |  datetime | not null                       |
 
-- `profile_id` references `profiles`
-- index on `profile_id`
+- `user_id` references `users`
+- index on `user_id`
 
 <br/>
