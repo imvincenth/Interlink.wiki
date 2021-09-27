@@ -20,6 +20,8 @@
       - `PostIndexItem`
 
 + `/mynetwork` - Connections management
+  - `ConnectionIndex`
+    - `ConnectionIndexItem`
 
 + `/mynetwork/invite-connect/connections` - User's connections
   - `ConnectionIndex`
