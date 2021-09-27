@@ -1,5 +1,5 @@
 + `/` 
-  - Homepage
+  - Splash
 + `/login` 
   - Sign in page (new session form)
 + `/signup` 
