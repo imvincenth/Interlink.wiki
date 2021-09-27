@@ -3,4 +3,5 @@
 + `/signup` - Sign up page (new user form)
 + `/feed` - News feed
 + `/users/:userId` - User profile page
-+ `/users/:userId/connections` - User's connections
++ `/mynetwork` - Connections manaagement
++ `/mynetwork/invite-connect/connections` - User's connections
