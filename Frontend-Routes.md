@@ -1,14 +1,20 @@
 + `/` 
-  - Splash
-+ `/login` 
-  - Sign in page (new session form)
-+ `/signup` 
-  - Sign up page (new user form)
-+ `/feed` 
-  - News feed
-+ `/users/:userId` 
-  - User profile page
-+ `/mynetwork` 
-  - Connections management
-+ `/mynetwork/invite-connect/connections` 
-  - User's connections
+  - `Splash`
++ `/login` - Sign in page
+  - `SessionForm`
++ `/signup` - Sign up page
+  - `NewUserForm`
++ `/feed` - News feed
+  - `PostIndex`
+    - `PostIndexItem`
+  - `CommentIndex`
+    - `CommentIndexItem`
++ `/users/:userId` - User profile page
+  - `UserProfile`
+    - `ProfileInformation`
+    - `PostIndex`
+      - `PostIndexItem`
++ `/mynetwork` - Connections management
++ `/mynetwork/invite-connect/connections` - User's connections
+  - `ConnectionIndex`
+    - `ConnectionIndexItem`
