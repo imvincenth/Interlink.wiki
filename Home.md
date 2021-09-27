@@ -5,5 +5,5 @@ Welcome to the Interlink wiki!
 * [MVP List](https://github.com/imvincenth/Interlink/wiki/MVP-List)
 * [Schema](https://github.com/imvincenth/Interlink/wiki/Schema)
 * [Sample State](https://github.com/imvincenth/Interlink/wiki/Sample-State)
-* Frontend routes and components
+* [Frontend routes and components](https://github.com/imvincenth/Interlink/wiki/Frontend-Routes)
 * Backend routes
