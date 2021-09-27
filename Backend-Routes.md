@@ -22,30 +22,30 @@
 + `DELETE` `/api/posts/:id` deleting an existing post belonging to the user
 
 ### `Comments`
-+ `GET` `/api/comments` 
-+ `POST` `/api/comments` 
-+ `PATCH` `/api/comments/:id` 
-+ `DELETE` `/api/comments/:id` 
++ `GET` `/api/comments` fetching all comments relevant to a single post
++ `POST` `/api/comments` creating a new comment
++ `PATCH` `/api/comments/:id` editing an existing comment belonging to the user
++ `DELETE` `/api/comments/:id` deleting an existing comment belonging to the user 
 
 ### `Reactions`
-+ `POST` `/api/reactions`
-+ `PATCH` `/api/reactions/:id`
-+ `DELETE` `/api/reactions/:id`
++ `POST` `/api/reactions` adding a reaction to a post or comment
++ `PATCH` `/api/reactions/:id` changing the type of an existing reaction
++ `DELETE` `/api/reactions/:id` removing the reaction from a post or comment
 
 ### `Connections`
-+ `GET` `/api/connections`
-+ `POST` `/api/connections`
-+ `PATCH` `/api/connections/:id`
-+ `DELETE` `/api/connections/:id`
++ `GET` `/api/connections` fetching all of a user's connections
++ `POST` `/api/connections`  creating a new connection request
++ `PATCH` `/api/connections/:id` handling the status of a connection request
++ `DELETE` `/api/connections/:id` removing an existing connection
 
 ### `Education`
-+ `GET` `/api/education`
-+ `POST` `/api/education`
-+ `PATCH` `/api/education/:id`
-+ `DELETE` `/api/education/:id`
++ `GET` `/api/education` fetching the education information for a user
++ `POST` `/api/education` adding education information for a user
++ `PATCH` `/api/education/:id` editing the existing education for a user
++ `DELETE` `/api/education/:id` removing the education information from a user
 
 ### `Experience`
-+ `GET` `/api/experiences`
-+ `POST` `/api/experiences`
-+ `PATCH` `/api/experiences/:id`
-+ `DELETE` `/api/experiences/:id`
++ `GET` `/api/experiences` fetching the experience information for a user
++ `POST` `/api/experiences` adding a work experience for a user
++ `PATCH` `/api/experiences/:id` editing the exiting experience for a user
++ `DELETE` `/api/experiences/:id` remove the work experience from a user
