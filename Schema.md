@@ -96,8 +96,8 @@
 | `school`           |   string  | not null                       |
 | `degree`           |   string  | optional                       |
 | `subject`          |   string  | optional                       |
-| `start_date`       |  integer  | optional                       |
-| `end_date`         |  integer  | optional                       |
+| `start_date`       |   string  | optional                       |
+| `end_date`         |   string  | optional                       |
 | `grade`            |   string  | optional                       |
 | `extracurriculars` |    text   | optional                       |
 | `description`      |    text   | optional                       |
@@ -118,9 +118,9 @@
 | `employment_type` |   string  | optional                       |
 | `company`         |   string  | not null                       |
 | `location`        |   string  | optional                       |
-| `start_date`      |  integer  | not null                       |
+| `start_date`      |   string  | not null                       |
 | `current_role`    |  boolean  | not null                       |
-| `end_date`        |  integer  | not null                       |
+| `end_date`        |   string  | not null                       |
 | `industry`        |   string  | not null                       |
 | `headline`        |    text   | optional                       |
 | `description`     |    text   | optional                       |
