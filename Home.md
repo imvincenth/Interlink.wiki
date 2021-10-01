@@ -1,6 +1,6 @@
-Welcome to the Interlink wiki!
+Welcome to the RingIn wiki!
 
-[Live Link](https://ringedin.herokuapp.com/#/)
+[RingIn - Live Link](https://ringedin.herokuapp.com/#/)
 
 # Interlink Design Documents
 
