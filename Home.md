@@ -2,7 +2,7 @@ Welcome to the RingIn wiki!
 
 [RingIn - Live Link](https://ringedin.herokuapp.com/#/)
 
-# Interlink Design Documents
+# RingIn Design Documents
 
 * [MVP List](https://github.com/imvincenth/Interlink/wiki/MVP-List)
 * [Schema](https://github.com/imvincenth/Interlink/wiki/Schema)
