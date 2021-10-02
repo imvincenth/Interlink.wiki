@@ -43,7 +43,7 @@
 - `user_id` references `users`
 - `comment_id` references `comments`
 - `post_id` references `posts`
-- index on `user_id, unique: true`
+- index on `user_id`
 - index on `comment_id`
 - index on `post_id`
 
