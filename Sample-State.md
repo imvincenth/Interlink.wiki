@@ -6,31 +6,19 @@
                 id: 1,
                 email: "yoonsunah@email.com",
                 firstName: "Sunah",
-                lastName: "Yoon",
-                headline: "Head Marketer at O3",
-                countryRegion: "South Korea",
-                postalCode: null,
-                cityDistrict: "Seoul"
+                lastName: "Yoon"
             },
             2: {
                 id: 2,
                 email: "parkjaewon@email.com",
                 firstName: "Jaewon",
-                lastName: "Park",
-                headline: "Team Manager",
-                countryRegion: "South Korea",
-                postalCode: null,
-                cityDistrict: "Seoul"
+                lastName: "Park"
             },
             3: {
                 id: 3,
                 email: "kanggun@email.com",
                 firstName: "Gun",
-                lastName: "Kang",
-                headline: "Rockstar",
-                countryRegion: "South Korea",
-                postalCode: null,
-                cityDistrict: "Seoul"
+                lastName: "Kang"
             }
         },
         posts: {
