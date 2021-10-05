@@ -7,7 +7,6 @@
 | `last_name`       |   string  | not null                       |
 | `headline`        |   string  | not null                       |
 | `country_region`  |   string  | not null                       |
-| `postal_code`     |   string  | optional                       |
 | `city_district`   |   string  | not null                       |
 | `password_digest` |   string  | not null                       |
 | `session_token`   |   string  | not null, indexed, unique      |
