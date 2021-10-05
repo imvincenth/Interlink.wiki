@@ -9,7 +9,6 @@
                 lastName: "Yoon",
                 headline: "Head Marketer at O3",
                 countryRegion: "South Korea",
-                postalCode: null,
                 cityDistrict: "Seoul"
             },
             2: {
@@ -19,7 +18,6 @@
                 lastName: "Park",
                 headline: "Team Manager",
                 countryRegion: "South Korea",
-                postalCode: null,
                 cityDistrict: "Seoul"
             },
             3: {
@@ -29,7 +27,6 @@
                 lastName: "Kang",
                 headline: "Rockstar",
                 countryRegion: "South Korea",
-                postalCode: null,
                 cityDistrict: "Seoul"
             }
         },
