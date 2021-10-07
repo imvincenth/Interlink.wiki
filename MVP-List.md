@@ -1,4 +1,4 @@
-# Interlink MVP List
+# RingIn MVP List
 
 Interlink is a clone of LinkedIn, a networking platform designed for professionals. Users create profiles to portray their past work experiences, education, and skills to potential employers. Users are able to make posts on business-related topics, comment on posts, and "like" posts and comments.
 
@@ -21,7 +21,7 @@ Interlink is a clone of LinkedIn, a networking platform designed for professiona
 + Users will be able to disconnect if so desired
 ### 6. News Feed (2 days)
 + Users will see a feed of posts from their connections
+### 7. Production README (0.5 days)
+
 ### BONUS Search Users
 + Users can search for and connect with other Interlink users
-
-### 7. Production README (0.5 days)
