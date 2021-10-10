@@ -24,4 +24,4 @@ Interlink is a clone of LinkedIn, a networking platform designed for professiona
 ### 7. Production README (0.5 days)
 
 ### BONUS Search Users
-+ Users can search for and connect with other Interlink users
++ Users can search for and connect with other RingIn users
